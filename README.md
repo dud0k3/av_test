@@ -14,7 +14,7 @@ python run.py --data data --out result
 python verify.py --data data --out result
 ```
 
-В `result/` появятся `submission.csv` и `авито7.txt` для Stepik. При повторном обучении часть позиций может измениться.
+В `result/` появятся `submission.csv` и `авито7.txt` для Stepik./
 
 ## Как работает решение
 
