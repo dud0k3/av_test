@@ -96,7 +96,7 @@ def offset(frame):
 
 
 def fit_predict(x, rows, test, family, config, threads, save_to=None):
-    from common import query_parts, row_weights
+    from .common import query_parts, row_weights
 
     _, sizes, starts = query_parts(rows)
     group = np.repeat(np.arange(len(sizes)), sizes)
@@ -238,7 +238,7 @@ def main():
     prepare(args.data, args.work, args.threads, args.rebuild)
     if args.prepare_only:
         return
-    from common import per_query
+    from .common import per_query
 
     rows, keys, x, tx, names = read_features(args.work)
     if args.validate or args.validate_only:

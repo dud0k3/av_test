@@ -9,7 +9,7 @@ import lightgbm as lgb
 import numpy as np
 import pandas as pd
 import xgboost as xgb
-from train import BASE_BLOCKS, EXTRA_BLOCKS, fingerprint, offset, prepare, write_submission
+from .train import BASE_BLOCKS, EXTRA_BLOCKS, fingerprint, offset, prepare, write_submission
 
 
 def main():
