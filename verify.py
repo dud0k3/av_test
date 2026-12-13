@@ -20,7 +20,7 @@ def main():
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     submission = args.out / "submission.csv"
-    packed = args.out / "submission-top10.txt"
+    packed = args.out / "авито7.txt"
 
     # Упаковщик проверяет покрытие пар и заново строит топ-10 из CSV.
     with tempfile.TemporaryDirectory() as temp:
